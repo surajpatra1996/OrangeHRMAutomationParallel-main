@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="3" name="regressionSuite" parallel="methods">
+    <parameter name="browser" value="chrome"/>
+    <test name="regressionTest">
+        <classes>
+            <class name="org.nt.orangeHRM.testcases.ExecuteTests" />
+        </classes>
+    </test> <!--
+	Test -->
+</suite> <!--
+Suite -->
